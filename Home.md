@@ -7,7 +7,7 @@ En esta Documentación veremos los siguientes tópicos:
 - [Instalación de FacturaScripts para República Dominicana](https://github.com/joenilson/fsRepublicaDominicana/wiki/Instalaci%C3%B3n-de-FacturaScripts)
 - [Instalación del plugin fsRepublicaDominicana](https://github.com/joenilson/fsRepublicaDominicana/wiki/Instalaci%C3%B3n-del-plugin-fsRepublicaDominicana)
 - [Configuración de los Rangos de NCF](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-los-Rangos-de-NCF)
-- [Configuración de la información de Productos para ser reconocidos como bienes o servicios]()
+- [Configuración de la información de Productos para ser reconocidos como bienes o servicios](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-los-Productos)
 - [Configuración de las facturas y notas de crédito]()
 - [Uso de los reportes fiscales 606, 607 y 608]()
 - [Busqueda de RNC al crear un proveedor o cliente]()
