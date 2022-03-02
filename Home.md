@@ -5,7 +5,7 @@ Bienvenido a la página de documentación del plugin de República Dominicana pa
 En esta Documentación veremos los siguientes tópicos:
 
 - [Instalación de FacturaScripts para República Dominicana](https://github.com/joenilson/fsRepublicaDominicana/wiki/Instalaci%C3%B3n-de-FacturaScripts)
-- [Instalación del plugin fsRepublicaDominicana]()
+- [Instalación del plugin fsRepublicaDominicana](https://github.com/joenilson/fsRepublicaDominicana/wiki/Instalaci%C3%B3n-del-plugin-fsRepublicaDominicana)
 - [Configuración de los Rangos de NCF]()
 - [Configuración de la información de Productos para ser reconocidos como bienes o servicios]()
 - [Configuración de las facturas y notas de crédito]()
