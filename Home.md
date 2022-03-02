@@ -9,7 +9,7 @@ En esta Documentación veremos los siguientes tópicos:
 - [Configuración de los Rangos de NCF](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-los-Rangos-de-NCF)
 - [Configuración de la información de Productos para ser reconocidos como bienes o servicios](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-los-Productos)
 - [Configuración de las facturas y notas de crédito](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-las-facturas-y-notas-de-cr%C3%A9dito)
-- [Uso de los reportes fiscales 606, 607 y 608]()
+- [Uso de los reportes fiscales](https://github.com/joenilson/fsRepublicaDominicana/wiki/Reportes-Fiscales)
 - [Busqueda de RNC al crear un proveedor o cliente]()
 
 
