@@ -11,7 +11,7 @@ En esta Documentación veremos los siguientes tópicos:
 * [Configuración de las facturas y notas de crédito](https://github.com/joenilson/fsRepublicaDominicana/wiki/Configuraci%C3%B3n-de-las-facturas-y-notas-de-cr%C3%A9dito)
 * [Uso de los reportes fiscales](https://github.com/joenilson/fsRepublicaDominicana/wiki/Reportes-Fiscales)
 * [Busqueda de RNC al crear un proveedor o cliente](https://github.com/joenilson/fsRepublicaDominicana/wiki/Busqueda-de-RNC)
-* [Migración desde FacturaScripts 2017 (FS2017)]()
+* [Migración desde FacturaScripts 2017 (FS2017)](https://github.com/joenilson/fsRepublicaDominicana/wiki/Migraci%C3%B3n-desde-FacturaScripts-2017)
 
 
 
